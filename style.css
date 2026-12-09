@@ -124,12 +124,22 @@ h2 { color: var(--brown); font-size: clamp(38px, 4.4vw, 57px); line-height: 1.12
   .main-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; margin: 0; padding: 22px 7%; background: var(--paper); border-top: 1px solid var(--line); flex-direction: column; gap: 20px; box-shadow: 0 12px 20px #4a302010; }
   .main-nav.open { display: flex; }
   .bag-link { font-size: 9px; }
-  .hero { grid-template-columns: 1fr; padding: 49px 7% 60px; gap: 34px; }
+  .hero {
+  grid-template-columns: 1fr;
+  padding: 48px 7% 60px;
+  gap: 34px;
+  min-height: auto;
+}
   .hero-copy { padding: 0; }
-  h1 { font-size: 58px; }
+ h1 {
+  font-size: clamp(48px, 12vw, 62px);
+}
   .hero-description { max-width: 310px; }
   .hero-note { margin-top: 28px; }
-  .hero-image-wrap { height: 340px; margin: 0 0 0 12px; }
+ .hero-image-wrap {
+  height: 340px;
+  margin: 0 0 0 12px;
+}
   .image-sticker { width: 85px; height: 85px; left: -25px; bottom: 25px; font-size: 14px; }
   .intro-strip { gap: 12px; padding: 17px 8px; font-size: 7px; letter-spacing: .1em; }
   .intro-strip b { font-size: 10px; }
