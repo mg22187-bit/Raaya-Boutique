@@ -259,8 +259,15 @@ h2 { color: var(--brown); font-size: clamp(38px, 4.4vw, 57px); line-height: 1.12
 }
 @media (max-width: 900px) {
   .site-header { padding: 0 5%; }
-  .hero { padding: 40px 5%; gap: 4%; min-height: 540px; }
-  .hero-image-wrap { height: 420px; }
+ .hero {
+  padding: 50px 5%;
+  gap: 4%;
+  min-height: 560px;
+}
+
+ .hero-image-wrap {
+  height: 420px;
+}
   .section-pad { padding: 78px 5%; }
   .category-card { height: 320px; }
   .product-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
@@ -275,7 +282,12 @@ h2 { color: var(--brown); font-size: clamp(38px, 4.4vw, 57px); line-height: 1.12
   .main-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; margin: 0; padding: 22px 7%; background: var(--paper); border-top: 1px solid var(--line); flex-direction: column; gap: 20px; box-shadow: 0 12px 20px #4a302010; }
   .main-nav.open { display: flex; }
   .bag-link { font-size: 9px; }
-  .hero { grid-template-columns: 1fr; padding: 49px 7% 60px; gap: 34px; }
+ .hero {
+  grid-template-columns: 1fr;
+  padding: 48px 7% 60px;
+  gap: 34px;
+  min-height: auto;
+}
   .hero-copy { padding: 0; }
   h1 { font-size: 58px; }
   .hero-description { max-width: 310px; }
