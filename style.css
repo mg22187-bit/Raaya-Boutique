@@ -182,11 +182,28 @@ h1 em, h2 em { color: var(--rose); font-weight: 500; }
 .hero-caption { position: absolute; bottom: -23px; right: 0; font-size: 8px; letter-spacing: .2em; color: var(--muted); }
 .intro-strip { display: flex; justify-content: center; align-items: center; gap: 45px; padding: 21px; background: var(--blush); color: var(--brown); text-transform: uppercase; letter-spacing: .18em; font-size: 9px; }
 .intro-strip b { color: var(--rose); font-size: 13px; }
-.section-pad { padding: 105px 7.2%; }
-.section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 38px; }
-.section-heading .eyebrow { margin-bottom: 13px; }
-h2 { color: var(--brown); font-size: clamp(38px, 4.4vw, 57px); line-height: 1.12; margin: 0; }
-.section-heading > p { color: var(--muted); line-height: 1.8; font-size: 11px; margin: 0 2% 5px 0; }
+.section-pad {
+  padding: 115px 7.2%;
+}
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 45px;
+  gap: 30px;
+}
+
+.section-heading .eyebrow {
+  margin-bottom: 15px;
+}
+
+.section-heading > p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 11px;
+  margin: 0 2% 7px 0;
+  max-width: 260px;
+}
 .category-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -434,7 +451,15 @@ h2 { color: var(--brown); font-size: clamp(38px, 4.4vw, 57px); line-height: 1.12
   .section-pad { padding: 68px 7%; }
   .section-heading { display: block; margin-bottom: 27px; }
   .section-heading > p { margin-top: 15px; }
-  h2 { font-size: 42px; }
+  h2 {
+  color: var(--brown);
+  font-family: var(--serif);
+  font-size: clamp(40px, 4.5vw, 59px);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -.045em;
+  margin: 0;
+}
 .category-grid {
   grid-template-columns: 1fr;
   gap: 18px;
