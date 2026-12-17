@@ -292,7 +292,10 @@ h2 { color: var(--brown); font-size: clamp(38px, 4.4vw, 57px); line-height: 1.12
   h1 { font-size: 58px; }
   .hero-description { max-width: 310px; }
   .hero-note { margin-top: 28px; }
-  .hero-image-wrap { height: 340px; margin: 0 0 0 12px; }
+ .hero-image-wrap {
+  height: 340px;
+  margin: 0 0 0 12px;
+}
   .image-sticker { width: 85px; height: 85px; left: -25px; bottom: 25px; font-size: 14px; }
   .intro-strip { gap: 12px; padding: 17px 8px; font-size: 7px; letter-spacing: .1em; }
   .intro-strip b { font-size: 10px; }
