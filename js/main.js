@@ -6,8 +6,8 @@
 // STORE DETAILS — update these with the real business links.
 const STORE = {
   name: "Raaya Boutique",
-  whatsappNumber: "947XXXXXXXX", // Sri Lanka: 94 followed by the number, without + or spaces
-  instagramUrl: "https://www.instagram.com/"
+  whatsappNumber: "94714363457", // Sri Lanka: 94 followed by the number, without + or spaces
+  instagramUrl: "https://www.instagram.com/_____rashmi_prashadi_/"
 };
 
 const NAV_LINKS = [
