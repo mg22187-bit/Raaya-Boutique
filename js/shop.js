@@ -5,13 +5,15 @@ let activeFilter = "All";
 const grid = document.getElementById("productGrid");
 const search = document.getElementById("productSearch");
 const filterButtons = document.querySelectorAll(".filter-btn");
-
+const sortSelect = document.getElementById("productSort");
 function renderProducts() {
   const term = search.value.trim().toLowerCase();
   const visible = products.filter(p =>
     (activeFilter === "All" || p.category === activeFilter) &&
     (p.name.toLowerCase().includes(term) || p.category.toLowerCase().includes(term))
   );
+    if (sortSelect?.value === "low") visible.sort((a, b) => a.price - b.price);
+  if (sortSelect?.value === "high") visible.sort((a, b) => b.price - a.price);
   grid.innerHTML = visible.length ? visible.map(p => `
     <article class="product-card">
       <div class="product-image-wrap">
@@ -35,6 +37,7 @@ function setFilter(category) {
 
 filterButtons.forEach(button => button.addEventListener("click", () => setFilter(button.dataset.filter)));
 search.addEventListener("input", renderProducts);
+sortSelect?.addEventListener("change", renderProducts);
 grid.addEventListener("click", event => {
   const button = event.target.closest("[data-add]");
   if (!button) return;
