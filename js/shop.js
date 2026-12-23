@@ -16,7 +16,7 @@ function renderProducts() {
     <article class="product-card">
       <div class="product-image-wrap">
         <a href="product.html?id=${p.id}"><img src="${p.image}" alt="${p.name}" loading="lazy"></a>
-        <span class="product-tag">${p.tag}</span>
+                ${p.tag ? `<span class="product-tag">${p.tag}</span>` : ""}
         <button class="add-button" data-add="${p.id}" aria-label="Add ${p.name} to your bag">+</button>
       </div>
       <div class="product-info">
