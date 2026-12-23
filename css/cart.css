@@ -1,3 +1,29 @@
 /* CART + CHECKOUT PAGE STYLES — Owner: Person C */
-/* TODO (Person C): style the cart table/list, totals, checkout form and confirmation message.
-   Reuse the colour variables from base.css (var(--brown), var(--rose), var(--blush) ...). */
+.empty-bag { text-align: center; }
+.empty-bag p { color: var(--muted); margin: 18px 0 26px; }
+
+.cart-list, .summary ul { list-style: none; padding: 0; }
+.cart-item { display: flex; gap: 18px; align-items: center; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.cart-item img { width: 90px; height: 90px; object-fit: cover; background: var(--blush); }
+.cart-info { flex: 1; }
+.cart-info h3 { margin: 0; font-family: var(--serif); font-weight: 500; }
+.cart-info p { color: var(--muted); margin: 6px 0 10px; }
+.qty { display: flex; align-items: center; gap: 12px; }
+.qty button { width: 32px; height: 32px; border: 1px solid var(--pink); background: var(--cream); color: var(--brown); cursor: pointer; }
+.qty .remove { width: auto; border: 0; background: none; color: var(--rose); text-decoration: underline; }
+.cart-total { display: flex; justify-content: space-between; gap: 20px; padding: 22px 0; font-size: 18px; color: var(--brown); }
+
+.checkout-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 8%; margin-top: 30px; align-items: start; }
+#checkoutForm label { display: block; margin-bottom: 14px; color: var(--brown); }
+#checkoutForm input, #checkoutForm textarea, #checkoutForm select { display: block; width: 100%; margin-top: 6px; padding: 12px; border: 1px solid var(--line); background: white; font: inherit; font-size: 16px; }
+#checkoutForm small { display: block; color: #a33a3a; margin-top: 4px; min-height: 14px; }
+#checkoutForm button { border: 0; cursor: pointer; }
+.summary { background: var(--cream); padding: 24px; }
+.summary li { display: flex; justify-content: space-between; gap: 15px; padding: 8px 0; }
+
+@media (max-width: 640px) {
+  .checkout-grid { grid-template-columns: 1fr; gap: 20px; }
+  .cart-item { flex-wrap: wrap; }
+  .cart-item img { width: 70px; height: 70px; }
+  .cart-item > strong { width: 100%; text-align: right; }
+}
