@@ -7,6 +7,7 @@
 .search-wrap { border-bottom: 1px solid #cdbbb2; display: flex; gap: 8px; align-items: center; padding: 7px 0; color: var(--rose); }
 .search-wrap input { border: 0; outline: 0; background: transparent; width: 175px; color: var(--brown); font-size: 10px; }
 .search-wrap input::placeholder { color: #a8958d; }
+.search-wrap:focus-within { border-bottom-color: var(--rose); }
 .product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 27px 17px; }
 .product-card { min-width: 0; }
 .product-image-wrap { height: 300px; position: relative; overflow: hidden; background: #f1e7df; }
