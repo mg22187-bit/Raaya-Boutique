@@ -22,7 +22,10 @@ if (!product) {
       </div>
     </div>`;
 
-  document.getElementById("addToBag").addEventListener("click", () => {
+  const button = document.getElementById("addToBag");
+  button.addEventListener("click", () => {
     Cart.add(product.id);
+    button.textContent = "Added ✓";
+    setTimeout(() => { button.textContent = "Add to bag"; }, 1500);
   });
 }
