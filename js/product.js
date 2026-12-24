@@ -6,26 +6,26 @@ if (!product) {
   detail.innerHTML = `
     <h1>Product not found</h1>
     <p>Sorry, we couldn't find that piece.</p>
-    <a href="shop.html">← Back to shop</a>`;
+    <a class="back-link" href="shop.html">← Back to shop</a>`;
 } else {
   document.title = product.name + " — Raaya Boutique";
   detail.innerHTML = `
-    <a href="shop.html">← Back to shop</a>
+    <a class="back-link" href="shop.html">← Back to shop</a>
     <div class="product-detail">
-      <img src="${product.image}" alt="${product.name}">
-      <div>
-        <p class="eyebrow">${product.category}</p>
+      <div class="detail-image">
+        <img src="${product.image}" alt="${product.name}">
+      </div>
+      <div class="detail-info">
+        <p class="detail-category">${product.category}</p>
         <h1>${product.name}</h1>
-        <p>${formatPrice(product.price)}</p>
-        <p>${product.description}</p>
-        <button id="addToBag" type="button">Add to bag</button>
+        <p class="detail-price">${formatPrice(product.price)}</p>
+        <p class="detail-desc">${product.description}</p>
+        <button id="addToBag" class="detail-btn" type="button">Add to bag</button>
       </div>
     </div>`;
 
-  const button = document.getElementById("addToBag");
-  button.addEventListener("click", () => {
+  document.getElementById("addToBag").addEventListener("click", () => {
     Cart.add(product.id);
-    button.textContent = "Added ✓";
-    setTimeout(() => { button.textContent = "Add to bag"; }, 1500);
+    showToast(product.name + " added to your bag");
   });
 }
